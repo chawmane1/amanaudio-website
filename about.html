@@ -103,10 +103,7 @@
     }
 
     .mesa-inner {
-      display: grid;
-      grid-template-columns: 1fr 380px;
-      gap: 5rem;
-      align-items: center;
+      max-width: 72ch;
     }
 
     .mesa-text h2 {
@@ -127,41 +124,6 @@
       margin-bottom: 0;
     }
 
-    .mesa-callout {
-      background: var(--blue-deeper);
-      border: 3px solid var(--brown);
-      padding: 2.25rem 2rem;
-    }
-
-    .mesa-callout-label {
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--amber);
-      margin-bottom: 1rem;
-    }
-
-    .mesa-callout-stat {
-      font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-      font-size: 3.5rem;
-      font-weight: 800;
-      line-height: 1;
-      color: var(--cream);
-      margin-bottom: 0.25rem;
-    }
-
-    .mesa-callout-desc {
-      font-size: 0.9rem;
-      color: var(--cream);
-      opacity: 0.55;
-      line-height: 1.6;
-      margin-bottom: 2rem;
-    }
-
-    .mesa-callout-stat + .mesa-callout-desc {
-      margin-bottom: 1.5rem;
-    }
 
     /* ── Approach section ── */
     .approach {
@@ -178,7 +140,7 @@
 
     .approach-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1fr;
       gap: 0;
       border: 3px solid var(--brown);
     }
@@ -295,7 +257,6 @@
     <section class="about-hero">
       <div class="about-hero-inner">
         <p class="about-hero-label">Aman Audio &nbsp;·&nbsp; Canandaigua, NY</p>
-        <h1>The Work<br>Speaks.</h1>
         <p class="about-hero-sub">
           I started Aman Audio because of my desire to work with my hands, and a curiosity
           to understand how things work. I quickly discovered there's no better way to learn 
@@ -311,20 +272,21 @@
           <div class="story-col">
             <h2>How I Got Here</h2>
             <p>
-              Sound has always fascinated me. There was a period where I seriously going to school
-              for acoustics. The job market pointed me toward computer science instead. My background in 
-              CS, particularly in theory, lent me a way to think about problems that has proven
-              to only benefit my work on circuits: the debugging mindset, the cause and effect,
-              the satisfaction of tracing a problem back to its root. That was always audio for me first.
-              Coding only deepened my process.
+              Sound has always fascinated me. For a time, I thought I might go to school for acoustics.
+              I eventually landed on computer science. However, the debugging and process logic required
+              in both fields proved to be quite similar. My background in CS, particularly theory, gave me
+              a way to approach audio problems in a different light. Oftentimes the best way to deepen one
+              form of thinking is to study another, and I certainly think this has been the case here.
+              Calling on my logic-based education for circuits benefitted my ability to debug, and my
+              familiarity navigating schematics furthered my comprehension of dense code blocks.
             </p>
             <p>
               I grew up in Rochester, and have spent five years building relationships
               in the local community before moving to Canandaigua in 2025. That time included
-              working along Rob Storms (co-founder of Sound Source) and John Nau (Nau Engineering),
-              who, if you're not familiar with, your gear almost certainly is. John took me under his wing,
-              and I had the opportunity to build some amps together. He's still the person I call
-              when something has me genuinely stumped. That relationship has shaped how I approach 
+              working alongside Rob Storms (co-founder of Sound Source) and John Nau (Nau Engineering).
+              John took me under his wing,
+              and I had the opportunity to build some amps together. He's still the person I can call
+              when something has me stumped. That relationship has shaped how I approach
               this work more than almost anything else.
             </p>
           </div>
@@ -358,8 +320,8 @@
             <h2>The Repair That Taught Me the Most</h2>
             <p>
               A Mesa Boogie 2:90 stereo simulcast came in essentially destroyed. I spent
-              a month and a half on it, well over a hundred hours. Not because I was
-              making money on it, but because it was too good an opportunity to pass up.
+              a month and a half on it, well over a hundred hours. Did I make money on it? Probably not.
+              But that wasn't the point. The education it provided was priceless.
             </p>
             <p>
               I had to carve carbon out of burnt board sections by hand. Every
@@ -368,20 +330,6 @@
               pinning it to pin 3 of a 12AX7. That's something I would have missed cold if I
               hadn't become intimately familiar with that circuit over the weeks before.
             </p>
-            <p>
-              That amp left working. I didn't charge nearly enough. But what I took away
-              from it in diagnostic instinct, patience, and knowledge of that Boogie
-              circuit, I couldn't have bought any other way.
-            </p>
-          </div>
-          <div class="mesa-callout">
-            <p class="mesa-callout-label">Mesa Boogie 2:90 Simulcast</p>
-            <div class="mesa-callout-stat">100+</div>
-            <p class="mesa-callout-desc">Hours spent on a single repair</p>
-            <div class="mesa-callout-stat">6</div>
-            <p class="mesa-callout-desc">Weeks from first look to working amp</p>
-            <div class="mesa-callout-stat">1</div>
-            <p class="mesa-callout-desc">Pin on one tube causing channel noise, found after days of tracing</p>
           </div>
         </div>
       </div>
@@ -400,22 +348,6 @@
               and I won't pad an estimate to cover my time on a learning curve.
             </p>
           </div>
-          <div class="approach-item">
-            <h3>Direct Communication</h3>
-            <p>
-              This is a one-person shop. When you bring your gear to Aman Audio, you're
-              talking to the person doing the work. No handoffs, no surprises, no
-              phone tag with someone who's never touched your amp.
-            </p>
-          </div>
-          <div class="approach-item">
-            <h3>Built for the Long Run</h3>
-            <p>
-              I'm not looking for one-time customers. I want to be a reliable resource
-              for people who take sound seriously: the kind of shop you come back to,
-              and that you'd recommend without hesitation.
-            </p>
-          </div>
         </div>
       </div>
     </section>
@@ -424,12 +356,6 @@
     <section class="about-cta">
       <div class="container">
         <div class="about-cta-inner">
-          <h2>Let's Get<br>Your Gear Working.</h2>
-          <p>
-            Drop me a message with what you've got and what's going on. I'll give you
-            an honest read on what it needs, what it'll cost, and when I can have it
-            back to you.
-          </p>
           <div class="about-cta-links">
             <a href="/#contact" class="btn btn-primary">Get a Quote</a>
             <a href="/services.html" class="btn btn-secondary">View Services</a>
