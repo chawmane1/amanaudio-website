@@ -10,3 +10,16 @@
   to = "/404"
   status = 404
   force = true
+
+# About page was merged into the home page.
+[[redirects]]
+  from = "/about.html"
+  to = "/#about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/#about"
+  status = 301
+  force = true

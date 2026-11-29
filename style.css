@@ -285,6 +285,11 @@ h1, h2, h3 {
   letter-spacing: 0.03em;
 }
 
+.hero-contact span:not(.hero-contact-divider) {
+  color: var(--cream);
+  opacity: 0.85;
+}
+
 .hero-contact a {
   color: var(--cream);
   opacity: 0.6;
@@ -306,7 +311,7 @@ h1, h2, h3 {
   border-bottom: 4px solid var(--cream-dark);
 }
 
-.services .section-title { color: var(--brown-dark); }
+.services .section-title { color: var(--brown-dark); margin-bottom: 2rem; }
 .services .section-subtitle { color: var(--text-mid); }
 
 .services-grid {
@@ -373,7 +378,7 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: 1fr 400px;
   gap: 5rem;
-  align-items: center;
+  align-items: start;
 }
 
 .about-text .section-title { color: var(--cream); }
@@ -404,6 +409,37 @@ h1, h2, h3 {
   color: var(--amber);
   font-weight: 600;
 }
+
+.about-text h3 {
+  color: var(--cream);
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  margin: 2.5rem 0 1rem;
+}
+
+/* ===========================
+   MESA STORY: cream block
+   =========================== */
+.mesa {
+  background: var(--cream);
+  padding: 5.5rem 0;
+  border-bottom: 4px solid var(--cream-dark);
+}
+
+.mesa-inner { max-width: 72ch; }
+
+.mesa .section-title {
+  color: var(--brown-dark);
+  margin-bottom: 1.25rem;
+}
+
+.mesa-inner p {
+  color: var(--text-mid);
+  margin-bottom: 1.25rem;
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+
+.mesa-inner p:last-child { margin-bottom: 0; }
 
 /* ===========================
    CONTACT: deep blue block
@@ -652,6 +688,7 @@ h1, h2, h3 {
 
   .services,
   .about,
+  .mesa,
   .contact {
     padding: 4rem 0;
   }
